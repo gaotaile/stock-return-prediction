@@ -109,10 +109,9 @@ The results highlight the importance of:
 stock-return-prediction/
 │
 ├── src/
-│   └── model.py              # Clean modeling pipeline
-│
-├── experiments/
-│   └── full_workflow.py      # Full iterative workflow and exploration
+│   ├── model.py                    (your original project)
+│   ├── regime_model.py             (single stock)
+│   └── multi_stock_regime.py       (multi-stock)
 │
 ├── README.md
 ├── requirements.txt
@@ -164,6 +163,34 @@ Rather than optimizing for accuracy alone, it demonstrates how:
 * proper diagnostics reveal underlying weaknesses
 * real-world data science requires interpreting results, not just producing them
 
+---
+Multi-Stock Market Regime Analysis
+
+This extension applies unsupervised learning to identify and compare market regimes across multiple assets.
+
+Assets analyzed:
+
+SHOP, AAPL, MSFT, NVDA, RTX, SPY
+
+Key features:
+
+Return
+Volatility
+Momentum
+Trend
+
+Methods:
+
+KMeans clustering for regime detection
+Regime duration analysis
+Transition probability modeling
+
+Key Findings:
+
+Growth stocks (e.g., NVDA, SHOP) exhibit significantly more extreme regimes
+Stable assets (SPY, RTX) remain in low-volatility states most of the time
+Regimes are short-lived, but exhibit strong persistence
+Sell-offs often transition rapidly into recovery phases
 ---
 
 ## Author
