@@ -168,7 +168,7 @@ Rather than optimizing for accuracy alone, it demonstrates how:
 
 ## Author
 
-John Gordon
+Tyler Gordon
 University of Notre Dame – Business Analytics
 
 ---
