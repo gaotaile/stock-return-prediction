@@ -1,3 +1,17 @@
+## Additional Project: Market Regime Detection (Unsupervised Learning)
+
+A second project explores market structure using KMeans clustering to identify distinct behavioral regimes.
+
+Key features:
+
+* Regime classification based on return, volatility, and momentum
+* Analysis of regime duration and persistence
+* Transition probability modeling between regimes
+* Visualization using heatmaps and time-series clustering
+
+This work is available in the `Unsupervised_model` branch.
+
+
 # Stock Return Prediction with Machine Learning
 
 ## Overview
